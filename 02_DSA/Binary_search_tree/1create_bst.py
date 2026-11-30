@@ -3,7 +3,7 @@
 #1. Insertion – Add a new node.
 #2. Searching – Find a particular node.
 #3. Deletion – Remove a node.
-#4. Traversal – Visit all nodes.
+#4. Traversal – Visit all nodes
 
 #create BST
 #A node contains three things:

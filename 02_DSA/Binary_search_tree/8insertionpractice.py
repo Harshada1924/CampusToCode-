@@ -50,11 +50,37 @@ def insert(root, data):
     return root
 
 
+def search(root,key):
+    #if tree is empty
+    if root is None:
+        return False
+    if root.data==key:
+        return True
+    if key<root.data:
+        return search(root.left,key)
+    else:
+        return search(root.right,key)
+
+
+def find_min(root):
+    if root is None:
+        return None
+    while root.left is not None:
+        root=root.left
+    return root.data
+
+
+def find_max(root):
+    if root is None:
+        return None
+    while root.right is not None:
+        root=root.right
+    return root.data
 # Initially, the tree is empty.
 root = None
 
 # Values that we want to insert into the BST.
-values = [50, 30, 70, 20, 40]
+values = [50, 30, 70, -20, 40]
 
 # Loop through each value in the list.
 for value in values:
@@ -74,7 +100,15 @@ print("Left child:", root.left.data)
 print("Right child:", root.right.data)
 
 
+#search a key
+key=60
+if search(root,key):
+    print("Token",key,"Found")
+else:
+    print("Token",key,"Not Found")
 
 
-
-
+#find minimum 
+print("Minimum value in bst",find_min(root))
+#find maximum
+print("Maximum value in bst",find_max(root))

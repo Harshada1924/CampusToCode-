@@ -13,7 +13,7 @@ def insert(root,data):
     else:
         root.right=insert(root.right,data)
         
-    return root
+    return root  #We return the current node reference so that the parent node does not lose its connection to the tree.
     
     
       

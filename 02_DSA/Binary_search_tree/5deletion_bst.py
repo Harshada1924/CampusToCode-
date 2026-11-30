@@ -32,12 +32,8 @@ def delete_node(root, key):
 
     # Case 3 (two children): find the smallest node in the right subtree (inorder successor)
     successor = find_min(root.right)
-    root.data = (
-        successor.data
-    )  # Copy the successor's value into the current node
-    root.right = delete_node(
-        root.right, successor.data
-    )  # Delete the duplicate successor node
+    root.data = (successor.data)  # Copy the successor's value into the current node
+    root.right = delete_node(root.right, successor.data)  # Delete the duplicate successor node
 
   return root
 

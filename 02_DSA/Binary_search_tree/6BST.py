@@ -3,7 +3,7 @@
 #Each token number is unique , and the hospital wants to retrieve patient records efficiently
 #tasks :
 #1. insert the following  token numbers into a bst :50 ,30,70,20,40,60,80,10
-#2.search for token in sorted token numbers 40
+#2. search for token in sorted token numbers 40
 #3. Diaplay all the numbers in sorted order
 #4. find the smallest to largest token numbers
 #5. delete token number 70  and display the updated bst
