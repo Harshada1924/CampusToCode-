@@ -16,9 +16,6 @@ def rotate_right(arr, k):
   reverse(0, k - 1)
   reverse(k, n - 1)
   return arr
-
-
-# These 3 lines MUST be at the left margin (no spaces before them) to produce output:
 nums = [1, 2, 3, 4, 5, 6, 7]
 result = rotate_right(nums, 3)
 print(result)
