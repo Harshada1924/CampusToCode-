@@ -4,8 +4,8 @@
 #          b. Create Binary_Search  Function to search any elements in the data set
 def bubble_sort(arr):
     n=len(arr)
-    for i in range(n-1):
-        for j in range(n-i-1):
+    for i in range(n-1):  #outer loop  controls no.of passes
+        for j in range(n-i-1):  #compares adjacent element
             if arr[j]>arr[j+1]:
                 arr[j],arr[j+1]=arr[j+1],arr[j]
     return arr
