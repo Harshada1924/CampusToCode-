@@ -1,0 +1,50 @@
+#function to divide the array
+def merge_sort(arr):
+    
+    if len(arr)<=1: #then do not have to sort just return array
+        return arr
+    mid=len(arr)//2
+    left=arr[:mid]  #slicing index 0 to mid
+    right=arr[mid:]  # slicing index mid to 0
+    left=merge_sort(left)
+    right=merge_sort(right)
+    return merge(left,right)
+def merge(left,right):
+    result=[]
+    i=0
+    j=0
+    while i<len(left) and j<len(right):
+        if left[i]<right[j]:
+            result.append(left[i])
+            i+=1
+        else:
+            result.append(right[j])
+            j+=1 
+    while i<len(left):
+        result.append(left[i])
+        i+=1
+    while j<len(right):
+        result.append(right[j])
+        j+=1
+    return result
+
+
+n=int(input("enter number of elements:"))
+arr=[]
+for i in range(n):
+    num=int(input("enter elements:"))
+    arr.append(num)
+    
+sortedarr=merge_sort(arr)
+print("sorted array:",sortedarr) 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
